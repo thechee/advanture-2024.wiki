@@ -46,7 +46,7 @@
 - As a logged in or logged out user, I want to be able to view a selection of vans.
 
 - When I'm on the /vans page:
-  - I can view a map center on my location, showing nearby vans.
+  - I can view a map centered on my location, showing nearby vans on the left hand side.
     - So that I can browse available vans that I can rent.
 - As a logged in or logged out user, I want to be able to view a specific van
   - When I'm on the /vans/:id page:
