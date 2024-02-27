@@ -1,3 +1,4 @@
 # **Database Schema**
 
-![Untitled](https://github.com/thechee/advanture-2024/assets/105754333/83587643-79fe-4a15-a7a8-5f3b09b70135)
+
+![Advanture-2024](https://github.com/thechee/advanture-2024/assets/105754333/45fc0dd9-eb62-4869-8ef8-ba22488d1c7c)
